@@ -14,14 +14,12 @@ While higher-accuracy diagnostic procedures exist, they are often cost-prohibiti
 This project addresses this clinical gap by providing a cost-effective, high-accuracy decision support tool.
 **It is designed not to replace clinicians, but to empower them** with actionable insights to optimize patient referral pathways and speed up specialized fibrosis assessments.
 
----
+The code is under the src directory. Each file is a .ipynb file. 
+`EDA.ipynb` contains exploratory data analysis that is used to understand the data.
+`Classical_Models.ipynb` trained a random forest and a XGBoost model with different target types. This was done to see if keeping the problem as a multi-class problem or converting it into a binary problem would be better.
+`Advanaced_Models.ipynb` contains the code that creates, trains, and evaluates 3 neural network models.
 
-## 🔑 Key Features
-
-* **Multimodal Integration:** Fuses visual features from B-mode ultrasound images with tabular clinical and laboratory data.
-* **Deep Learning Classification:** Utilizes a Convolutional Neural Network (CNN) classifier for accurate stage grading.
-* **Confidence Scoring:** Generates explicit confidence metrics alongside predictions to support clinical decision-making and risk triage.
-* **Cost-Effective Early Triage:** Offers higher diagnostic accuracy than standard ultrasound alone without requiring high-cost secondary imaging.
+The files were run using Python 3.12.3. The the libraries and versions used can be found in `requirements.txt`.
 
 ---
 
@@ -30,7 +28,7 @@ The BEHSOF dataset used can be found [here](https://figshare.com/articles/datase
 
 Version 1 is used since the other versions require passwords to unzip the data.
 
-The data was unzipped and placed placed in a top-level directory named `data`.
+The data was unzipped and placed in top-level directory named `data`. If you are attempting to run the notebooks make sure the to have this top-level `data` directory and that it directly contains the `BEHSOF_images.csv` and `Demo_data.csv` files and the `image_Data` directory.
 
 ---
 
